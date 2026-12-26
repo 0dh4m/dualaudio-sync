@@ -85,7 +85,7 @@ Double-click `scripts\start.bat` or run:
 ```bash
 python app.py
 ```
-Open your browser at `http://localhost:5000` to access the Control Deck.
+Open your browser at `http://localhost:5050` to access the Control Deck.
 
 ---
 
