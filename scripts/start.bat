@@ -15,7 +15,7 @@ if %errorlevel% neq 0 (
 )
 
 echo [INFO] Starting DualAudio Web Application...
-start http://localhost:5000
+start http://localhost:5050
 python app.py
 
 pause
